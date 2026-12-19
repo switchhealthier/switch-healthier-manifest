@@ -1,0 +1,23 @@
+{
+  "id": "https://www.switchhealthier.com/",
+  "name": "Switch Healthier",
+  "short_name": "Switch Healthier",
+  "description": "Make the switch, live healthier.",
+  "start_url": "https://www.switchhealthier.com/",
+  "scope": "https://www.switchhealthier.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh91uTJpUsRaw-aBAn__fP9i46dPsyec8vnDfrx1ACT9PEK19sW4gdCQ74o9IwjJ3x7kiGsj5wljZPnN4N40Hq1rTaJHS2GDT6PqaDzV0L9tUmSyXXl_qKGCBGj2U1kG0EXK1uCtFokL0AF8aRTDRrHd1wjiYQ3D_aJ-7zXy1UPtKpApJDgSpHfxQAzOK8/s1600/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlGDTXZnV99W2Ywr3vVqKB8JiqQFft3FMcmGFtWyghn2bErRPosXF3QHqT08dAD6beY4d0KtBIvzK-gYUmJ2wZUUiZBsdXLCBQzsXFKgEqsT7uLt3h_9xgiUgvsSmakTTw_910BUuXihJXrTgcXVRyIH1rLK35p2KjHwQFqaY2gB0TobQHDWBAJTSGnM/s1600/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
